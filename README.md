@@ -530,8 +530,4 @@ See the [LICENSE](LICENSE) file for details.
 - GitHub: [@mniMdShahjahan](https://github.com/mniMdShahjahan)
 - LinkedIn: [Md Shahjahan](https://www.linkedin.com/in/md-shahjahan-a1a0481b9/)
 
----
 
-\<p align="center">   If you find this project interesting, consider giving it a ⭐ on GitHub! \</p>
-
-\<p align="center">   Built with Java, Spring Boot, Spring AI, React.js and PostgreSQL. \</p>
