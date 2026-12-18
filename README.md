@@ -1,25 +1,24 @@
-# DocuMind  AI-Powered Document Assistant
+# DocuMind: AI-Powered Document Assistant
 
-\<p align="center">
-&#x20; \<strong>Intelligent Document Question Answering Using Retrieval-Augmented Generation (RAG)\</strong>
-\</p>
+<p align="center">
+  <strong>Intelligent Document Question Answering Using Retrieval-Augmented Generation (RAG)</strong>
+</p>
 
-\<p align="center">
-&#x20; A full-stack AI-powered document assistant that allows users to upload documents and interact with their content through natural language questions.
-\</p>
+<p align="center">
+  A full-stack AI-powered document assistant that allows users to upload documents and interact with their content through natural language questions.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-21-orange?logo=openjdk](https://img.shields.io/badge/Java-21-orange?logo=openjdk)" alt="Java 21" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20Boot-4.1.0-brightgreen?logo=springboot](https://img.shields.io/badge/Spring%20Boot-4.1.0-brightgreen?logo=springboot)" alt="Spring Boot" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring%20AI-2.0.0-blue](https://img.shields.io/badge/Spring%20AI-2.0.0-blue)" alt="Spring AI" />
-&#x20; \<img src="[https://img.shields.io/badge/React.js-Frontend-61DAFB?logo=react](https://img.shields.io/badge/React.js-Frontend-61DAFB?logo=react)" alt="React" />
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)" alt="PostgreSQL" />
-&#x20; \<img src="[https://img.shields.io/badge/PGVector-Vector%20Search-336791](https://img.shields.io/badge/PGVector-Vector%20Search-336791)" alt="PGVector" />
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-yellow.svg](https://img.shields.io/badge/License-MIT-yellow.svg)" alt="MIT License" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.1.0-brightgreen?logo=springboot" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring%20AI-2.0.0-blue" alt="Spring AI" />
+  <img src="https://img.shields.io/badge/React.js-Frontend-61DAFB?logo=react" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/PGVector-Vector%20Search-336791" alt="PGVector" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License" />
+</p>
 
 ---
-
 ## Overview
 
 **DocuMind AI** is a full-stack AI-powered document assistant designed to make information retrieval from documents faster, smarter, and more intuitive.
