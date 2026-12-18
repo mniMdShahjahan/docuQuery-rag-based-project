@@ -32,10 +32,6 @@ The application combines **Spring Boot**, **Spring AI**, **OpenAI embeddings**, 
 
 The pipeline in one paragraph: uploaded documents are parsed, split into chunks, converted into vector embeddings and stored in PostgreSQL. When a user asks a question, the most relevant chunks are retrieved by similarity search and passed to the language model, which writes a grounded answer.
 
-## Screenshots
-
-No screenshots available.
-
 ## Key Features
 
 ### Document Intelligence
