@@ -22,34 +22,6 @@
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Screenshots](#screenshots)
-- [Key Features](#key-features)
-- [Architecture](#architecture)
-- [How RAG Works](#how-rag-works)
-- [Technology Stack](#technology-stack)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Configuration Reference](#configuration-reference)
-- [Run Everything with Docker Compose](#run-everything-with-docker-compose)
-- [Application Workflow](#application-workflow)
-- [Supported Document Formats](#supported-document-formats)
-- [Authentication and Security](#authentication-and-security)
-- [Performance Optimization](#performance-optimization)
-- [API Documentation](#api-documentation)
-- [Database and Vector Storage](#database-and-vector-storage)
-- [Testing](#testing)
-- [Troubleshooting](#troubleshooting)
-- [FAQ](#faq)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [License](#license)
-- [Author](#author)
-
----
-
 ## Overview
 
 **DocuQuery** is a full-stack AI-powered document assistant designed to make information retrieval from documents faster, smarter, and more intuitive.
@@ -62,18 +34,7 @@ The pipeline in one paragraph: uploaded documents are parsed, split into chunks,
 
 ## Screenshots
 
-Save your UI screenshot to `docs/screenshots/dashboard.png` and it will appear here.
-
-![DocuQuery dashboard](docs/screenshots/dashboard.png)
-
-The interface includes:
-
-- A **Knowledge Base** sidebar with drag-and-drop upload, file filter, chunk counts and indexing status.
-- A **Scope** selector to query all documents or a single document.
-- **Search Chunks** (`Cmd/Ctrl + K`) for direct semantic search over indexed chunks.
-- A **Stream Tokens** toggle for live, token-by-token answers.
-- Quick-start prompt cards: Summarize Key Points, Interview / Q&A Insights, Action Items & Deadlines, Technical Concepts.
-- Light and dark themes and a direct link to the **Swagger API** docs.
+No screenshots available.
 
 ## Key Features
 
@@ -220,10 +181,6 @@ docuQuery-rag-based-project/
 │
 ├── .mvn/
 │   └── wrapper/
-│
-├── docs/
-│   └── screenshots/
-│       └── dashboard.png
 │
 ├── frontend/
 │   ├── public/
