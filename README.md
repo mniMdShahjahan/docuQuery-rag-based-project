@@ -1,4 +1,4 @@
-# DocuMind AI – AI-Powered Document Assistant
+# DocuMind  AI-Powered Document Assistant
 
 \<p align="center">
 &#x20; \<strong>Intelligent Document Question Answering Using Retrieval-Augmented Generation (RAG)\</strong>
